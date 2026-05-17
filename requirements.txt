@@ -1,0 +1,16 @@
+# YOLOv8 饮料瓶检测器依赖
+# Python >= 3.8
+
+# Ultralytics YOLOv8
+ultralytics>=8.0.0
+
+# OpenCV图像处理
+opencv-python>=4.8.0
+
+# 进度条
+tqdm>=4.65.0
+
+# PyTorch (如需本地GPU训练)
+# torch>=2.0.0
+# torchvision>=0.15.0
+# conda install --force-reinstall pytorch torchvision pytorch-cuda=12.1 -c pytorch -c nvidia
